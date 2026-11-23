@@ -1,0 +1,123 @@
+# Every training run used in the paper: <run name> <run.py arguments>. Run with: python queue_runner.py experiments/paper_runs.txt --slots 1
+# Label efficiency (Table 1, Fig. 2) and leave-one-league-out (Table 8)
+e3_linear_f1.00_s0 --head linear --frac 1.0 --seed 0
+e3_cos_f1.00_s0 --head proto --proj none --lam 0.0 --frac 1.0 --seed 0
+e3_cossc_f1.00_s0 --head proto --proj none --lam 0.1 --frac 1.0 --seed 0
+e3_linear_f0.05_s0 --head linear --frac 0.05 --seed 0
+e3_cos_f0.05_s0 --head proto --proj none --lam 0.0 --frac 0.05 --seed 0
+e3_cossc_f0.05_s0 --head proto --proj none --lam 0.1 --frac 0.05 --seed 0
+e3_linear_f0.25_s0 --head linear --frac 0.25 --seed 0
+e3_cos_f0.25_s0 --head proto --proj none --lam 0.0 --frac 0.25 --seed 0
+e3_cossc_f0.25_s0 --head proto --proj none --lam 0.1 --frac 0.25 --seed 0
+e3_linear_f0.50_s0 --head linear --frac 0.5 --seed 0
+e3_cos_f0.50_s0 --head proto --proj none --lam 0.0 --frac 0.5 --seed 0
+e3_cossc_f0.50_s0 --head proto --proj none --lam 0.1 --frac 0.5 --seed 0
+e3_linear_f0.10_s0 --head linear --frac 0.1 --seed 0
+e3_cos_f0.10_s0 --head proto --proj none --lam 0.0 --frac 0.1 --seed 0
+e3_cossc_f0.10_s0 --head proto --proj none --lam 0.1 --frac 0.1 --seed 0
+e3_linear_f0.01_s0 --head linear --frac 0.01 --seed 0
+e3_cos_f0.01_s0 --head proto --proj none --lam 0.0 --frac 0.01 --seed 0
+e3_cossc_f0.01_s0 --head proto --proj none --lam 0.1 --frac 0.01 --seed 0
+e3_linear_f0.01_s1 --head linear --frac 0.01 --seed 1
+e3_cos_f0.01_s1 --head proto --proj none --lam 0.0 --frac 0.01 --seed 1
+e3_cossc_f0.01_s1 --head proto --proj none --lam 0.1 --frac 0.01 --seed 1
+e3_linear_f0.05_s1 --head linear --frac 0.05 --seed 1
+e3_cos_f0.05_s1 --head proto --proj none --lam 0.0 --frac 0.05 --seed 1
+e3_cossc_f0.05_s1 --head proto --proj none --lam 0.1 --frac 0.05 --seed 1
+e3_linear_f0.10_s1 --head linear --frac 0.1 --seed 1
+e3_cos_f0.10_s1 --head proto --proj none --lam 0.0 --frac 0.1 --seed 1
+e3_cossc_f0.10_s1 --head proto --proj none --lam 0.1 --frac 0.1 --seed 1
+e3_linear_f0.25_s1 --head linear --frac 0.25 --seed 1
+e3_cos_f0.25_s1 --head proto --proj none --lam 0.0 --frac 0.25 --seed 1
+e3_cossc_f0.25_s1 --head proto --proj none --lam 0.1 --frac 0.25 --seed 1
+e3_linear_f0.50_s1 --head linear --frac 0.5 --seed 1
+e3_cos_f0.50_s1 --head proto --proj none --lam 0.0 --frac 0.5 --seed 1
+e3_cossc_f0.50_s1 --head proto --proj none --lam 0.1 --frac 0.5 --seed 1
+e3_linear_f1.00_s1 --head linear --frac 1.0 --seed 1
+e3_cos_f1.00_s1 --head proto --proj none --lam 0.0 --frac 1.0 --seed 1
+e3_cossc_f1.00_s1 --head proto --proj none --lam 0.1 --frac 1.0 --seed 1
+e3_linear_f0.01_s2 --head linear --frac 0.01 --seed 2
+e3_cos_f0.01_s2 --head proto --proj none --lam 0.0 --frac 0.01 --seed 2
+e3_cossc_f0.01_s2 --head proto --proj none --lam 0.1 --frac 0.01 --seed 2
+e3_linear_f0.05_s2 --head linear --frac 0.05 --seed 2
+e3_cos_f0.05_s2 --head proto --proj none --lam 0.0 --frac 0.05 --seed 2
+e3_cossc_f0.05_s2 --head proto --proj none --lam 0.1 --frac 0.05 --seed 2
+e3_linear_f0.10_s2 --head linear --frac 0.1 --seed 2
+e3_cos_f0.10_s2 --head proto --proj none --lam 0.0 --frac 0.1 --seed 2
+e3_cossc_f0.10_s2 --head proto --proj none --lam 0.1 --frac 0.1 --seed 2
+e3_linear_f0.25_s2 --head linear --frac 0.25 --seed 2
+e3_cos_f0.25_s2 --head proto --proj none --lam 0.0 --frac 0.25 --seed 2
+e3_cossc_f0.25_s2 --head proto --proj none --lam 0.1 --frac 0.25 --seed 2
+e3_linear_f0.50_s2 --head linear --frac 0.5 --seed 2
+e3_cos_f0.50_s2 --head proto --proj none --lam 0.0 --frac 0.5 --seed 2
+e3_cossc_f0.50_s2 --head proto --proj none --lam 0.1 --frac 0.5 --seed 2
+e3_linear_f1.00_s2 --head linear --frac 1.0 --seed 2
+e3_cos_f1.00_s2 --head proto --proj none --lam 0.0 --frac 1.0 --seed 2
+e3_cossc_f1.00_s2 --head proto --proj none --lam 0.1 --frac 1.0 --seed 2
+e5_linear_loo-england_epl --head linear --exclude_league england_epl --seed 0
+e5_cos_loo-england_epl --head proto --proj none --lam 0.0 --exclude_league england_epl --seed 0
+e5_linear_loo-europe_uefa-champions-league --head linear --exclude_league europe_uefa-champions-league --seed 0
+e5_cos_loo-europe_uefa-champions-league --head proto --proj none --lam 0.0 --exclude_league europe_uefa-champions-league --seed 0
+e5_linear_loo-germany_bundesliga --head linear --exclude_league germany_bundesliga --seed 0
+e5_cos_loo-germany_bundesliga --head proto --proj none --lam 0.0 --exclude_league germany_bundesliga --seed 0
+e5_linear_loo-italy_serie-a --head linear --exclude_league italy_serie-a --seed 0
+e5_cos_loo-italy_serie-a --head proto --proj none --lam 0.0 --exclude_league italy_serie-a --seed 0
+e5_linear_loo-spain_laliga --head linear --exclude_league spain_laliga --seed 0
+e5_cos_loo-spain_laliga --head proto --proj none --lam 0.0 --exclude_league spain_laliga --seed 0
+e3_linsc_f0.01_s0 --lam 0.5 --frac 0.01
+e3_linsc_f0.01_s1 --lam 0.5 --frac 0.01 --seed 1
+e3_linsc_f0.01_s2 --lam 0.5 --frac 0.01 --seed 2
+e3_linsc_f0.05_s0 --lam 0.5 --frac 0.05
+e3_linsc_f0.05_s1 --lam 0.5 --frac 0.05 --seed 1
+e3_linsc_f0.05_s2 --lam 0.5 --frac 0.05 --seed 2
+e3_linsc_f0.10_s0 --lam 0.5 --frac 0.1
+e3_linsc_f0.10_s1 --lam 0.5 --frac 0.1 --seed 1
+e3_linsc_f0.10_s2 --lam 0.5 --frac 0.1 --seed 2
+e3_linsc_f0.25_s0 --lam 0.5 --frac 0.25
+e3_linsc_f0.25_s1 --lam 0.5 --frac 0.25 --seed 1
+e3_linsc_f0.25_s2 --lam 0.5 --frac 0.25 --seed 2
+e3_linsc_f0.50_s0 --lam 0.5 --frac 0.5
+e3_linsc_f0.50_s1 --lam 0.5 --frac 0.5 --seed 1
+e3_linsc_f0.50_s2 --lam 0.5 --frac 0.5 --seed 2
+# Few-shot base models (held-out rare classes, Tables 6 and A.10)
+e4_linear_s0 --head linear --drop_rare --seed 0
+e4_cos_s0 --head proto --proj none --lam 0.0 --drop_rare --seed 0
+e4_cossc_s0 --head proto --proj none --lam 0.1 --drop_rare --seed 0
+# SupCon weight sweep, 100% of the games (Table 3)
+e6_cossc_lam0.05_s0 --head proto --proj none --lam 0.05
+e6_cossc_lam0.25_s0 --head proto --proj none --lam 0.25
+e6_cossc_lam0.50_s0 --head proto --proj none --lam 0.5
+e6_cossc_lam1.00_s0 --head proto --proj none --lam 1.0
+e6_cossc_lam1.00_s1 --head proto --proj none --lam 1.0 --seed 1
+e6_cossc_lam1.00_s2 --head proto --proj none --lam 1.0 --seed 2
+e6_linsc_lam0.10_s0 --lam 0.1
+e6_linsc_lam0.25_s0 --lam 0.25
+e6_linsc_lam0.25_s1 --lam 0.25 --seed 1
+e6_linsc_lam0.25_s2 --lam 0.25 --seed 2
+e6_linsc_lam0.50_s0 --lam 0.5
+e6_linsc_lam0.50_s1 --lam 0.5 --seed 1
+e6_linsc_lam0.50_s2 --lam 0.5 --seed 2
+e6_linsc_lam1.00_s0 --lam 1.0
+e6_linsc_lam1.00_s1 --lam 1.0 --seed 1
+e6_linsc_lam1.00_s2 --lam 1.0 --seed 2
+# Head-design ablation, 10% of the games (Table 2)
+d_mlp_f0.10 --head mlp --frac 0.1
+d_proto_lam0.0_f0.10 --head proto --frac 0.1
+d_proto_lam0.1_f0.10 --head proto --lam 0.1 --frac 0.1
+d_proto_lam0.5_f0.10 --head proto --lam 0.5 --frac 0.1
+d_protoL_lam0.5_f0.10 --head proto --proj linear --lam 0.5 --frac 0.1
+d_protoN_lam0.0_f0.10 --head proto --proj none --frac 0.1
+d_protoN_lam0.1_f0.10 --head proto --proj none --lam 0.1 --frac 0.1
+d_protoN_lam0.5_f0.10 --head proto --proj none --lam 0.5 --frac 0.1
+# SupCon label rule, focal and class-weighted BCE (Tables 4 and 7)
+r2_focal_s0 --head linear --loss focal --seed 0
+r2_wbce_s0 --head linear --loss wbce --seed 0
+r2_linscE_f0.01_s0 --head linear --lam 0.5 --supcon evt --frac 0.01 --seed 0
+r2_linscE_f0.01_s1 --head linear --lam 0.5 --supcon evt --frac 0.01 --seed 1
+r2_linscE_f0.01_s2 --head linear --lam 0.5 --supcon evt --frac 0.01 --seed 2
+r2_linscE_f0.05_s0 --head linear --lam 0.5 --supcon evt --frac 0.05 --seed 0
+r2_linscE_f0.05_s1 --head linear --lam 0.5 --supcon evt --frac 0.05 --seed 1
+r2_linscE_f0.05_s2 --head linear --lam 0.5 --supcon evt --frac 0.05 --seed 2
+r2_linscE_f1.00_s0 --head linear --lam 0.5 --supcon evt --seed 0
+r2_linscE_f1.00_s1 --head linear --lam 0.5 --supcon evt --seed 1
+r2_linscE_f1.00_s2 --head linear --lam 0.5 --supcon evt --seed 2
