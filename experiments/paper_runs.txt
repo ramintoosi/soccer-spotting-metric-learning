@@ -100,6 +100,14 @@ e6_linsc_lam0.50_s2 --lam 0.5 --seed 2
 e6_linsc_lam1.00_s0 --lam 1.0
 e6_linsc_lam1.00_s1 --lam 1.0 --seed 1
 e6_linsc_lam1.00_s2 --lam 1.0 --seed 2
+e6_linsc_lam0.10_s1 --lam 0.1 --seed 1
+e6_linsc_lam0.10_s2 --lam 0.1 --seed 2
+e6_cossc_lam0.05_s1 --head proto --proj none --lam 0.05 --seed 1
+e6_cossc_lam0.05_s2 --head proto --proj none --lam 0.05 --seed 2
+e6_cossc_lam0.25_s1 --head proto --proj none --lam 0.25 --seed 1
+e6_cossc_lam0.25_s2 --head proto --proj none --lam 0.25 --seed 2
+e6_cossc_lam0.50_s1 --head proto --proj none --lam 0.5 --seed 1
+e6_cossc_lam0.50_s2 --head proto --proj none --lam 0.5 --seed 2
 # Head-design ablation, 10% of the games (Table 2)
 d_mlp_f0.10 --head mlp --frac 0.1
 d_proto_lam0.0_f0.10 --head proto --frac 0.1
