@@ -3,7 +3,7 @@
 This repository holds the code for the paper:
 
 > **Metric learning for soccer action spotting: Label efficiency, temporal precision and few-shot rare events**
-> Ramin Toosi, School of Electrical and Computer Engineering, University of Tehran.
+> Banafshe Ghardashbegi (Tarbiat Modares University), Ramin Toosi (University of Tehran), Azim Akhtarshenas (Universitat Politècnica de València).
 
 The paper studies metric-learning heads for the NetVLAD++ action-spotting architecture on SoccerNet-v2:
 
