@@ -79,7 +79,7 @@ Each run writes `$S3_ROOT/runs/<name>/results.json` (test loose and tight Averag
 |---|---|
 | `aggregate.py` | tables and label-efficiency figures from all runs |
 | `r2_stats.py` | sample std and paired *t*-tests over matched seeds |
-| `e4_fewshot.py` | few-shot spotting of held-out classes (Tables 6, 7, A.10) |
+| `e4_fewshot.py` | few-shot spotting of held-out classes (Tables 6, 7 and Supplementary Table S1) |
 | `e7_embed.py` | spectral clustering, 1-NN and t-SNE of the embeddings (Table 9, Fig. 4) |
 | `e8_peaks.py` | score-peak analysis around test events (Table 5, Fig. 3) |
 
